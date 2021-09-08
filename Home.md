@@ -4,4 +4,4 @@ Welcome to the mis wiki!
 [01.스크립트 문법](#01.스크립트-문법)
 ## 01.스크립트 문법
 
-[pick match 로 if, else if, else 문 구현하기](pick match 로 if, else if, else 문 구현하기) 
+1. pick match 로 if, else if, else 문 구현하기(pick match 로 if, else if, else 문 구현하기) 
