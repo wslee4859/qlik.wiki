@@ -21,6 +21,7 @@ Welcome to the mis wiki!
 1. 띄어쓰기는 - 로 연결해준다. 2. 영어는 모두 소문자로 작성한다.
 이 두 가지를 주의하면서 작성 :)
 
+<hr/>
 
 ## 스크립트 및 차트 문법
  [1. PICK MATCH](#pick-match)
