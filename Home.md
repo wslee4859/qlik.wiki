@@ -29,3 +29,26 @@ Let CNT = NoOfRows('Calendar');
 ```
 
 
+### For 문
+```
+For k=0 to $(CNT)-1
+
+    Let vWorkMon=Peek('기준년월', $(k), 'Calendar');
+
+    [Link_영업정보]:
+    LOAD
+        _Link_영업정보,
+        내수구분,
+        _Key_일자,
+        사업부문코드&지사코드&지점코드 As _Concat_부문지사지점,
+        사업부문코드,
+        지사코드,
+        지점코드,
+        루트분류코드
+    //     _Key_년월,
+    FROM [lib://TargetMart/2.음료영업정보/Link_영업정보_$(vWorkMon).qvd]
+    (qvd);
+
+Next k
+```
+
