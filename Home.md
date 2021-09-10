@@ -12,6 +12,10 @@ Welcome to the mis wiki!
 
 ### 기준년월 구하기
 ```
+Let @SDate = '202101'
+Let @EDate = '202109'
+Let varMinDate = Num(Date#(@SDate&01,'YYYYMMDD'));     // 전체 데이터 처리 기간
+Let varMaxDate = Num(Date#(@EDate&01,'YYYYMMDD'));
 Calendar:
 LOAD Distinct Num#(Date(YMD,'YYYYMM')) As 기준년월
 ;
