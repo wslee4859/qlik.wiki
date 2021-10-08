@@ -1,5 +1,3 @@
-
-# 집계함수 - FirstSortedValue 함수  
 특정 집계 차원의 지표 중 최대값/최소값에 해당하는 데이터 추출   
 https://help.qlik.com/ko-KR/sense/August2021/Subsystems/Hub/Content/Sense_Hub/Scripting/AggregationFunctions/firstsorted.htm  
 ### trouble shooting   
