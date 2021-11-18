@@ -11,4 +11,5 @@ Welcome to the mis wiki!
 
 [API](API)   
 
+[트러블슈팅](트러블슈팅)
 
