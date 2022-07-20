@@ -1,3 +1,10 @@
+# 회계재무 금액 불일치 CASE
+
+### 물류비 안맞는 경우
+
+> BW GL_ACCOUNT 랑 SAP T-code FS03 의 계정 확인
+
+
 # 손익계산서 조회 T-code
 음료 : Y_PLLOT1
 
